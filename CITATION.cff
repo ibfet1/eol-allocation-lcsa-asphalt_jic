@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Code and data for: End-of-life allocation rules as hidden market assumptions: A probabilistic life cycle sustainability assessment of reclaimed and rubberized asphalt"
+version: 1.0.0
+date-released: 2026-12-14
+license: MIT
+type: software
+authors:
+  - family-names: Fetuga
+    given-names: Ibrahim Ademola
+    affiliation: "Department of Civil and Environmental Engineering, Morgan State University"
+    email: ibfet1@morgan.edu
+  - family-names: Owolabi
+    given-names: Oludare Adegbola
+    affiliation: "Department of Civil and Environmental Engineering, Morgan State University"
+  - family-names: Sasanya
+    given-names: Blessing Funmbi
+    affiliation: "Department of Civil and Environmental Engineering, Morgan State University"
+keywords:
+  - life cycle sustainability assessment
+  - end-of-life allocation
+  - reclaimed asphalt pavement
+  - crumb rubber
+  - polynomial chaos
+  - reliability methods
